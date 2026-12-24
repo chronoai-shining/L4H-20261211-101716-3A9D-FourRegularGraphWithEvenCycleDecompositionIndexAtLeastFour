@@ -1,0 +1,1 @@
+Lean 4.35.0 with --trust=0 checked Target.lean and CliquePorts.lean. Target.lean only elaborates the frozen statement.

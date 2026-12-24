@@ -1,0 +1,20 @@
+Checked 2000 graphs
+Checked 4000 graphs
+Checked 6000 graphs
+Checked 8000 graphs
+Checked 10000 graphs
+Checked 12000 graphs
+{
+  "seed": 20261224,
+  "trials": 12000,
+  "max_order": 40,
+  "checked": 12000,
+  "counts": {
+    "concentrated/multi": 3111,
+    "uniform/multi": 2959,
+    "blocked/multi": 3966,
+    "uniform/simple": 1071,
+    "concentrated/simple": 893
+  },
+  "witness": null
+}

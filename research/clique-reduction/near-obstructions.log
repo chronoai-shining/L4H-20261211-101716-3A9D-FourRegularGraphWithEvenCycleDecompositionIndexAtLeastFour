@@ -1,0 +1,19 @@
+{
+  "witness": null,
+  "trials": 4000,
+  "seed": 41240,
+  "counts": {
+    "2/satisfiable3": 1245,
+    "1/satisfiable3": 1208,
+    "4/satisfiable3": 660,
+    "3/satisfiable3": 665,
+    "1/unsatisfiable3": 170,
+    "1/no_ecd": 170,
+    "2/unsatisfiable3": 39,
+    "2/no_ecd": 39,
+    "3/unsatisfiable3": 9,
+    "3/no_ecd": 9,
+    "4/unsatisfiable3": 4,
+    "4/no_ecd": 4
+  }
+}
